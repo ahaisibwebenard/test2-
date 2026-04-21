@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Professional Indigo Palette -->
+    <color name="primaryColor">#1A237E</color>
+    <color name="primaryLightColor">#534BAE</color>
+    <color name="primaryDarkColor">#000051</color>
+    <color name="secondaryColor">#FFC107</color>
+    <color name="secondaryLightColor">#FFF350</color>
+    <color name="secondaryDarkColor">#C79100</color>
+
+    <color name="backgroundColor">#F5F7FA</color>
+    <color name="cardBackgroundColor">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="textColorPrimary">#1C1C1E</color>
+    <color name="textColorSecondary">#636366</color>
+    <color name="hintColor">#8E8E93</color>
+
+    <!-- Field Colors -->
+    <color name="fieldStrokeColor">#D1D1D6</color>
+    <color name="fieldFocusedStrokeColor">#1A237E</color>
+    <color name="fieldFillColor">#F2F2F7</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

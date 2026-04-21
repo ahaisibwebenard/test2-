@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Clinic Portal</string>
+    <string name="clinic_name">Community Health Clinic</string>
+    <string name="assessment_title">Patient Intake Assessment</string>
+
+    <string name="section_patient">Patient Profile</string>
+    <string name="label_name">Patient Name</string>
+    <string name="label_age">Age (Years)</string>
+
+    <string name="section_symptoms">Presenting Symptoms</string>
+    <string name="symptom_fever">Fever</string>
+    <string name="symptom_cough">Cough</string>
+    <string name="symptom_headache">Headache</string>
+    <string name="symptom_stomach_pain">Stomach Pain</string>
+
+    <string name="section_severity">Severity Rating</string>
+    <string name="level_mild">Mild</string>
+    <string name="level_moderate">Moderate</string>
+    <string name="level_severe">Severe</string>
+
+    <string name="action_submit">Complete Assessment</string>
+    <string name="section_summary">Assessment Summary</string>
+
+    <string name="error_fill_fields">Please ensure name and age are provided.</string>
+    <string name="error_select_symptom">At least one symptom must be selected.</string>
+    <string name="error_select_severity">Select a severity level for triage.</string>
+</resources>

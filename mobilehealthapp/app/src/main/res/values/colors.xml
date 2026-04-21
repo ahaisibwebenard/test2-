@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Medical Palette -->
+    <color name="primary">#0277BD</color> <!-- Deep Medical Blue -->
+    <color name="primary_variant">#01579B</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#26A69A</color> <!-- Healing Teal -->
+    <color name="secondary_variant">#00897B</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="accent">#00B0FF</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="background">#F4F7F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_patient_bg">#F0F7FF</color> <!-- Ultra light blue -->
+    <color name="card_symptoms_bg">#F1FBF9</color> <!-- Ultra light teal -->
+    <color name="card_severity_bg">#F9F9F9</color> <!-- Ultra light gray -->
+    <color name="divider">#D1D9E6</color>
+
+    <!-- Typography (Slate-based for readability) -->
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#546E7A</color>
+    <color name="text_hint">#90A4AE</color>
+
+    <!-- Severity Indicators (Professional Tones) -->
+    <color name="mild_green">#4CAF50</color>
+    <color name="moderate_orange">#FF9800</color>
+    <color name="severe_red">#E53935</color>
+
+    <!-- Utilities -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
